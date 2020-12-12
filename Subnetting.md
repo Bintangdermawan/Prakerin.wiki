@@ -1,6 +1,6 @@
 Subnetting adalah teknik memecah network menjadi beberapa subnetwork yang lebih kecil. Subneting hanya dapat di lakukan pada IP address kelas A, B dan C. Dengan teknik subnetting maka suatu netwrok dapat menciptakan beberapa network tambahan, tetapi itu bisa mengurangi max host yang ada dalam setiap network tersebut. Berikut contoh soal beserta jawabannya.
 
-A. 192.168.3.5/25
+**A. 192.168.3.5/25**
 
 Host seluruhnya adalah 2^(32-25)=2^7=128
 
